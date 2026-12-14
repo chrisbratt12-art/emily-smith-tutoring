@@ -110,15 +110,16 @@ The quick question form uses the same settings. The free Web3Forms plan is plent
 
 To update the social sharing picture, replace `images/og-image.png` with a 1200 x 630 design (the Canva steps are in the Design Brief).
 
-## 6. Publishing on GitHub Pages (free)
+## 6. Where the site lives (Cloudflare Pages, free)
 
-1. Sign in to GitHub and create a new **public** repository, for example `chrisbratt12-art/emily-smith-tutoring`.
-2. Press "uploading an existing file" and drag in `index.html`, `README.md` and the whole `images` folder. Press "Commit changes".
-3. Go to **Settings**, then **Pages**. Under "Build and deployment" choose **Deploy from a branch**, branch **main**, folder **/ (root)**, and press Save.
-4. After a minute or two the site is live at `https://chrisbratt12-art.github.io/emily-smith-tutoring/`.
-5. To make changes later, edit `index.html` on GitHub (pencil icon) or upload a new copy. The site updates automatically.
+The live site is **https://emily-smith-tutoring.pages.dev/**
 
-**Custom domain (optional, roughly £10 a year):** buy a name such as `emilysmithtutoring.co.uk`, then in **Settings**, **Pages**, **Custom domain**, enter it and follow GitHub's instructions to add the DNS records at the domain company. Tick **Enforce HTTPS** once it appears. Afterwards change the `og:image` line in `index.html` to the full address, for example `https://emilysmithtutoring.co.uk/images/og-image.png`, so link previews show the picture everywhere.
+- The code is in the GitHub repository `chrisbratt12-art/emily-smith-tutoring` (branch `main`).
+- Cloudflare Pages is connected to that repository (framework preset: None, no build command, output folder left blank). Every change pushed to `main` goes live automatically within a minute or two.
+- To make a change yourself, edit `index.html` on GitHub (pencil icon) or upload a new copy, then commit. Cloudflare picks it up on its own.
+- The page's canonical link, `og:url` and `og:image` already point at this address, so link previews show the picture when the link is shared.
+
+**Custom domain (optional, roughly £10 a year):** buy a name such as `emilysmithtutoring.co.uk`, then in Cloudflare open **Workers and Pages**, **emily-smith-tutoring**, **Custom domains**, and follow the steps. Afterwards change the three `https://emily-smith-tutoring.pages.dev/` addresses near the top of `index.html` (canonical, `og:url`, `og:image`) and the `url` in the structured data block to the new domain.
 
 ## 7. Upgrading to Cal.com or Calendly later
 

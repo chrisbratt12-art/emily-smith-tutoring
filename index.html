@@ -650,6 +650,16 @@ h3{font-size:1.35rem;line-height:1.2}
 .menu-row.pop .btn{background:var(--butter-mid);border-color:var(--butter-mid);color:var(--ink);box-shadow:0 4px 0 rgba(0,0,0,.25)}
 .menu-row.pop .btn:hover{background:#FFE58A;border-color:#FFE58A;color:var(--ink)}
 
+/* Real photos */
+.photo-frame img{object-position:50% 20%}
+.about-pics{display:grid;gap:2.2rem;justify-items:center}
+.polaroid{margin:0;background:#fff;padding:12px 12px 10px;transform:rotate(-4deg);max-width:280px;box-shadow:0 10px 24px rgba(30,47,77,.12);transition:transform .6s var(--spring)}
+.polaroid:hover{transform:rotate(0) scale(1.04)}
+.polaroid img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
+.polaroid figcaption{font-family:var(--font-hand);font-size:1.45rem;font-weight:700;color:var(--ink);text-align:center;padding-top:.4rem}
+.about-pics .sticky-note{margin-top:-1.2rem}
+.round-pic{width:120px;height:120px;border-radius:50% 46% 54% 48% / 48% 54% 46% 52%;object-fit:cover;object-position:50% 25%;border:4px solid var(--butter-mid);float:right;margin:0 0 1rem 1rem;transform:rotate(4deg)}
+
 </style>
 </head>
 <body>
@@ -766,7 +776,7 @@ h3{font-size:1.35rem;line-height:1.2}
         <div class="hero-blob b2" aria-hidden="true"></div>
         <div class="hero-blob" aria-hidden="true"></div>
         <div class="photo-frame">
-          <img src="images/emily-photo.png" alt="Emily Smith, qualified early years and KS1 teacher, smiling" width="600" height="800" fetchpriority="high">
+          <img src="images/emily-hero.jpg" alt="Emily Smith, qualified early years and KS1 teacher, smiling in a pink jumper by the river in Leeds" width="750" height="1000" fetchpriority="high">
         </div>
         <div class="hello-tag"><strong>Hello, I'm Emily!</strong>Teacher, Maths lover and mum of two</div>
         <div class="hello-tag right">Ages <strong>3 to 7</strong></div>
@@ -801,11 +811,17 @@ h3{font-size:1.35rem;line-height:1.2}
         <h2 id="about-title">Hello, I'm Emily. <span class="scribble">Lovely to meet you.</span></h2>
         <p class="big-lead">I have spent my whole career with three to seven year olds, and I still think it is the most exciting age to teach. It is when a child first cracks the code of reading, or suddenly sees that numbers make sense. I love being there for that moment.</p>
       </div>
+      <div class="about-pics">
+      <figure class="polaroid">
+        <img src="images/emily-family.jpg" alt="Emily at a summer fair with her little boy on her shoulders" width="640" height="640" loading="lazy">
+        <figcaption>Off duty, with my little one</figcaption>
+      </figure>
       <aside class="sticky-note" aria-label="Fun fact">
         <p class="hand">Fun fact!</p>
         <p>I studied art before I trained as a teacher, so expect drawing, making and lots of hands-on resources.</p>
         <svg class="doodle wiggle" style="width:34px;right:-10px;top:-14px" aria-hidden="true"><use href="#d-star"/></svg>
       </aside>
+      </div>
     </div>
 
     <ul class="counters" aria-label="Emily at a glance">
@@ -1436,6 +1452,7 @@ h3{font-size:1.35rem;line-height:1.2}
       </ul>
     </div>
     <div class="ready">
+      <img class="round-pic" src="images/emily-round.jpg" alt="Emily Smith smiling" width="480" height="480" loading="lazy">
       <h3>Ready when you are</h3>
       <p>Whether your child is about to start Reception, finding phonics tricky or simply needs a confidence boost, a quick chat is the best first step.</p>
       <div style="display:flex;flex-wrap:wrap;gap:.75rem">

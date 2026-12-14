@@ -7,7 +7,7 @@ This folder holds a complete, single page website for Emily Smith Tutoring. Ever
 | File | What it is |
 | --- | --- |
 | `index.html` | The whole website: content, styles and the booking calendar |
-| `images/emily-photo.png` | Placeholder portrait (600 x 800 pixels). Swap for a real photo |
+| `images/emily-hero.jpg` | Placeholder portrait (600 x 800 pixels). Swap for a real photo |
 | `images/og-image.png` | The preview picture shown when the link is shared on Facebook, WhatsApp and so on (1200 x 630) |
 | `images/logo.svg` | The logo wordmark, for Canva, letterheads and social profiles |
 | `images/favicon.svg` | The little star icon shown in the browser tab |
@@ -105,7 +105,7 @@ The quick question form uses the same settings. The free Web3Forms plan is plent
 
 1. Choose a warm, well lit photo, ideally portrait shape (3 by 4), with Emily smiling and looking at the camera. No children's faces unless parents have given written permission.
 2. Resize it to about 600 x 800 pixels (Canva or squoosh.app work well) and keep it under 200 KB.
-3. Save it as `images/emily-photo.png` (replacing the placeholder), or save it as `emily-photo.jpg` and change `images/emily-photo.png` to `images/emily-photo.jpg` in `index.html`.
+3. Save it as `images/emily-hero.jpg` (replacing the placeholder), or save it as `emily-photo.jpg` and change `images/emily-hero.jpg` to `images/emily-photo.jpg` in `index.html`.
 4. Check the `alt` text describes the photo.
 
 To update the social sharing picture, replace `images/og-image.png` with a 1200 x 630 design (the Canva steps are in the Design Brief).
